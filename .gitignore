@@ -22,3 +22,7 @@ release/
 HANDOFF.md
 NEXT_SESSION_PROMPT.md
 *.password
+
+# Local portable development builds
+/LOCAL-BUILDS/
+/local-build.log
